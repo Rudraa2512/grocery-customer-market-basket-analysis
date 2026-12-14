@@ -222,21 +222,6 @@ Use hourly and day-of-week purchasing patterns to support staffing and inventory
 - The dataset represents historical US grocery purchasing behaviour rather than current Indian quick-commerce transactions.
 - Product associations indicate purchasing relationships, not necessarily causation.
 
-## Reference
-
-This project is inspired by [Grocery Reorder Analysis by Koushik Maity](https://github.com/koushikxy/grocery-reorder-analysis), using the publicly available Instacart Market Basket dataset.
-
-## Project Status
-
-- [x] Business problem identification
-- [x] Dataset selection
-- [x] Analytical framework design
-- [ ] Database implementation
-- [ ] SQL analysis and independent benchmark validation
-- [ ] Customer segmentation
-- [ ] Market basket analysis
-- [ ] Excel dashboard
-- [ ] Final report
 
 ## Author
 
